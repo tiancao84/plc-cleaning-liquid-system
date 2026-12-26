@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Document>
+  <Engineering version="V21" />
+  <Hmi.Globalization.TextList ID="0">
+    <AttributeList>
+      <Name>步号说明列表</Name>
+      <Selection>Decimal</Selection>
+    </AttributeList>
+    <ObjectList>
+      <MultilingualText ID="1" CompositionName="Comment">
+        <ObjectList>
+          <MultilingualTextItem ID="2" CompositionName="Items">
+            <AttributeList>
+              <Culture>zh-CN</Culture>
+              <Text><body><p>projectT 整数步号状态机中文说明</p></body></Text>
+            </AttributeList>
+          </MultilingualTextItem>
+        </ObjectList>
+      </MultilingualText>
+        <Hmi.Globalization.TextListEntry ID="10" CompositionName="Entries">
+          <AttributeList>
+            <DefaultEntry>false</DefaultEntry>
+            <From>0</From>
+            <Parent />
+            <To>0</To>
+          </AttributeList>
+          <ObjectList>
+            <MultilingualText ID="11" CompositionName="Text">
+              <ObjectList>
+                <MultilingualTextItem ID="12" CompositionName="Items">
+                  <AttributeList>
+                    <Culture>zh-CN</Culture>
+                    <Text><body><p>0 - 待机/整机就绪</p></body></Text>
+                  </AttributeList>
+                </MultilingualTextItem>
+              </ObjectList>
+            </MultilingualText>
+          </ObjectList>
+        </Hmi.Globalization.TextListEntry>
+        <Hmi.Globalization.TextListEntry ID="13" CompositionName="Entries">
+          <AttributeList>
+            <DefaultEntry>false</DefaultEntry>
+            <From>10</From>
+            <Parent />
+            <To>10</To>
+          </AttributeList>
+          <ObjectList>
+            <MultilingualText ID="14" CompositionName="Text">
+              <ObjectList>
+                <MultilingualTextItem ID="15" CompositionName="Items">
+                  <AttributeList>
+                    <Culture>zh-CN</Culture>
+                    <Text><body><p>10 - 计量罐并行补料</p></body></Text>
+                  </AttributeList>
+                </MultilingualTextItem>
+              </ObjectList>
+            </MultilingualText>
+          </ObjectList>
+        </Hmi.Globalization.TextListEntry>
+        <Hmi.Globalization.TextListEntry ID="16" CompositionName="Entries">
+          <AttributeList>
+            <DefaultEntry>false</DefaultEntry>
+            <From>20</From>
+            <Parent />
+            <To>20</To>
+          </AttributeList>
+          <ObjectList>
+            <MultilingualText ID="17" CompositionName="Text">
+              <ObjectList>
+                <MultilingualTextItem ID="18" CompositionName="Items">
+                  <AttributeList>
+                    <Culture>zh-CN</Culture>
+                    <Text><body><p>20 - 清水定量送入配液罐</p></body></Text>
+                  </AttributeList>
+                </MultilingualTextItem>
+              </ObjectList>
+            </MultilingualText>
+          </ObjectList>
+        </Hmi.Globalization.TextListEntry>
+        <Hmi.Globalization.TextListEntry ID="19" CompositionName="Entries">
+          <AttributeList>
+            <DefaultEntry>false</DefaultEntry>
+            <From>25</From>
+            <Parent />
+            <To>25</To>
+          </AttributeList>
+          <ObjectList>
+            <MultilingualText ID="1A" CompositionName="Text">
+              <ObjectList>
+                <MultilingualTextItem ID="1B" CompositionName="Items">
+                  <AttributeList>
+                    <Culture>zh-CN</Culture>
+                    <Text><body><p>25 - 停泵稳态与3#离低位确认</p></body></Text>
+                  </AttributeList>
+                </MultilingualTextItem>
+              </ObjectList>
+            </MultilingualText>
+          </ObjectList>
+        </Hmi.Globalization.TextListEntry>
+        <Hmi.Globalization.TextListEntry ID="1C" CompositionName="Entries">
+          <AttributeList>
+            <DefaultEntry>false</DefaultEntry>
+            <From>30</From>
+            <Parent />
+            <To>30</To>
+          </AttributeList>
+          <ObjectList>
+            <MultilingualText ID="1D" CompositionName="Text">
+              <ObjectList>
+                <MultilingualTextItem ID="1E" CompositionName="Items">
+                  <AttributeList>
+                    <Culture>zh-CN</Culture>
+                    <Text><body><p>30 - 开启V1与建立循环回流</p></body></Text>
+                  </AttributeList>
+                </MultilingualTextItem>
+              </ObjectList>
+            </MultilingualText>
+          </ObjectList>
+        </Hmi.Globalization.TextListEntry>
+        <Hmi.Globalization.TextListEntry ID="1F" CompositionName="Entries">
+          <AttributeList>
+            <DefaultEntry>false</DefaultEntry>
+            <From>40</From>
+            <Parent />
+            <To>40</To>
+          </AttributeList>
+          <ObjectList>
+            <MultilingualText ID="20" CompositionName="Text">
+              <ObjectList>
+                <MultilingualTextItem ID="21" CompositionName="Items">
+                  <AttributeList>
+                    <Culture>zh-CN</Culture>
+                    <Text><body><p>40 - 回流投加浓缩液</p></body></Text>
+                  </AttributeList>
+                </MultilingualTextItem>
+              </ObjectList>
+            </MultilingualText>
+          </ObjectList>
+        </Hmi.Globalization.TextListEntry>
+        <Hmi.Globalization.TextListEntry ID="22" CompositionName="Entries">
+          <AttributeList>
+            <DefaultEntry>false</DefaultEntry>
+            <From>50</From>
+            <Parent />
+            <To>50</To>
+          </AttributeList>
+          <ObjectList>
+            <MultilingualText ID="23" CompositionName="Text">
+              <ObjectList>
+                <MultilingualTextItem ID="24" CompositionName="Items">
+                  <AttributeList>
+                    <Culture>zh-CN</Culture>
+                    <Text><body><p>50 - 连续循环混合计时</p></body></Text>
+                  </AttributeList>
+                </MultilingualTextItem>
+              </ObjectList>
+            </MultilingualText>
+          </ObjectList>
+        </Hmi.Globalization.TextListEntry>
+        <Hmi.Globalization.TextListEntry ID="25" CompositionName="Entries">
+          <AttributeList>
+            <DefaultEntry>false</DefaultEntry>
+            <From>60</From>
+            <Parent />
+            <To>60</To>
+          </AttributeList>
+          <ObjectList>
+            <MultilingualText ID="26" CompositionName="Text">
+              <ObjectList>
+                <MultilingualTextItem ID="27" CompositionName="Items">
+                  <AttributeList>
+                    <Culture>zh-CN</Culture>
+                    <Text><body><p>60 - 切回流准备转料</p></body></Text>
+                  </AttributeList>
+                </MultilingualTextItem>
+              </ObjectList>
+            </MultilingualText>
+          </ObjectList>
+        </Hmi.Globalization.TextListEntry>
+        <Hmi.Globalization.TextListEntry ID="28" CompositionName="Entries">
+          <AttributeList>
+            <DefaultEntry>false</DefaultEntry>
+            <From>70</From>
+            <Parent />
+            <To>70</To>
+          </AttributeList>
+          <ObjectList>
+            <MultilingualText ID="29" CompositionName="Text">
+              <ObjectList>
+                <MultilingualTextItem ID="2A" CompositionName="Items">
+                  <AttributeList>
+                    <Culture>zh-CN</Culture>
+                    <Text><body><p>70 - 开V2与成品分段转料</p></body></Text>
+                  </AttributeList>
+                </MultilingualTextItem>
+              </ObjectList>
+            </MultilingualText>
+          </ObjectList>
+        </Hmi.Globalization.TextListEntry>
+        <Hmi.Globalization.TextListEntry ID="2B" CompositionName="Entries">
+          <AttributeList>
+            <DefaultEntry>false</DefaultEntry>
+            <From>80</From>
+            <Parent />
+            <To>80</To>
+          </AttributeList>
+          <ObjectList>
+            <MultilingualText ID="2C" CompositionName="Text">
+              <ObjectList>
+                <MultilingualTextItem ID="2D" CompositionName="Items">
+                  <AttributeList>
+                    <Culture>zh-CN</Culture>
+                    <Text><body><p>80 - 分段出料与续转/批结束</p></body></Text>
+                  </AttributeList>
+                </MultilingualTextItem>
+              </ObjectList>
+            </MultilingualText>
+          </ObjectList>
+        </Hmi.Globalization.TextListEntry>
+    </ObjectList>
+  </Hmi.Globalization.TextList>
+</Document>
