@@ -1,0 +1,4 @@
+ID,Name,"Alarm text [zh-CN], Alarm text",FieldInfo [Alarm text],Class,Trigger tag,Trigger bit,Acknowledgement tag,Acknowledgement bit,PLC acknowledgement tag,PLC acknowledgement bit,Group,Report,"Info text [zh-CN], Info text"
+1,ALM_急停激活,急停激活！全部泵已停机、阀门已关闭,,Errors,HMI_状态报警字,8,<No value>,0,<No value>,0,<No value>,False,<No value>
+2,ALM_3罐高液位,3#配液罐高液位报警！请检查配液罐液位与进料阀,,Warnings,HMI_状态报警字,14,<No value>,0,<No value>,0,<No value>,False,<No value>
+3,ALM_4罐高液位,4#成品罐高液位报警！已暂停转料并准备出料,,Warnings,HMI_状态报警字,15,<No value>,0,<No value>,0,<No value>,False,<No value>
