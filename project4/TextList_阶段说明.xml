@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Document>
+  <Engineering version="V21" />
+  <Hmi.TextGraphicList.TextList ID="0">
+    <AttributeList><Name>阶段说明列表</Name><Selection>Decimal</Selection></AttributeList>
+    <ObjectList>
+      <MultilingualText ID="1" CompositionName="Comment"><ObjectList>
+        <MultilingualTextItem ID="2" CompositionName="Items">
+          <AttributeList><Culture>zh-CN</Culture>
+          <Text><body><p>project4 当前阶段整数说明</p></body></Text></AttributeList>
+        </MultilingualTextItem></ObjectList></MultilingualText>
+<Hmi.TextGraphicList.TextListEntry ID="10" CompositionName="Entries">
+          <AttributeList><DefaultEntry>false</DefaultEntry><From>0</From><Parent /><To>0</To></AttributeList>
+          <ObjectList><MultilingualText ID="11" CompositionName="Text"><ObjectList>
+            <MultilingualTextItem ID="12" CompositionName="Items">
+              <AttributeList><Culture>zh-CN</Culture>
+              <Text><body><p>0 - 待机就绪</p></body></Text></AttributeList>
+            </MultilingualTextItem></ObjectList></MultilingualText></ObjectList>
+        </Hmi.TextGraphicList.TextListEntry>
+<Hmi.TextGraphicList.TextListEntry ID="13" CompositionName="Entries">
+          <AttributeList><DefaultEntry>false</DefaultEntry><From>1</From><Parent /><To>1</To></AttributeList>
+          <ObjectList><MultilingualText ID="14" CompositionName="Text"><ObjectList>
+            <MultilingualTextItem ID="15" CompositionName="Items">
+              <AttributeList><Culture>zh-CN</Culture>
+              <Text><body><p>1 - 补料送水</p></body></Text></AttributeList>
+            </MultilingualTextItem></ObjectList></MultilingualText></ObjectList>
+        </Hmi.TextGraphicList.TextListEntry>
+<Hmi.TextGraphicList.TextListEntry ID="16" CompositionName="Entries">
+          <AttributeList><DefaultEntry>false</DefaultEntry><From>2</From><Parent /><To>2</To></AttributeList>
+          <ObjectList><MultilingualText ID="17" CompositionName="Text"><ObjectList>
+            <MultilingualTextItem ID="18" CompositionName="Items">
+              <AttributeList><Culture>zh-CN</Culture>
+              <Text><body><p>2 - 回流投加</p></body></Text></AttributeList>
+            </MultilingualTextItem></ObjectList></MultilingualText></ObjectList>
+        </Hmi.TextGraphicList.TextListEntry>
+<Hmi.TextGraphicList.TextListEntry ID="19" CompositionName="Entries">
+          <AttributeList><DefaultEntry>false</DefaultEntry><From>3</From><Parent /><To>3</To></AttributeList>
+          <ObjectList><MultilingualText ID="20" CompositionName="Text"><ObjectList>
+            <MultilingualTextItem ID="21" CompositionName="Items">
+              <AttributeList><Culture>zh-CN</Culture>
+              <Text><body><p>3 - 混合</p></body></Text></AttributeList>
+            </MultilingualTextItem></ObjectList></MultilingualText></ObjectList>
+        </Hmi.TextGraphicList.TextListEntry>
+<Hmi.TextGraphicList.TextListEntry ID="22" CompositionName="Entries">
+          <AttributeList><DefaultEntry>false</DefaultEntry><From>4</From><Parent /><To>4</To></AttributeList>
+          <ObjectList><MultilingualText ID="23" CompositionName="Text"><ObjectList>
+            <MultilingualTextItem ID="24" CompositionName="Items">
+              <AttributeList><Culture>zh-CN</Culture>
+              <Text><body><p>4 - 转料</p></body></Text></AttributeList>
+            </MultilingualTextItem></ObjectList></MultilingualText></ObjectList>
+        </Hmi.TextGraphicList.TextListEntry>
+<Hmi.TextGraphicList.TextListEntry ID="25" CompositionName="Entries">
+          <AttributeList><DefaultEntry>false</DefaultEntry><From>5</From><Parent /><To>5</To></AttributeList>
+          <ObjectList><MultilingualText ID="26" CompositionName="Text"><ObjectList>
+            <MultilingualTextItem ID="27" CompositionName="Items">
+              <AttributeList><Culture>zh-CN</Culture>
+              <Text><body><p>5 - 出料</p></body></Text></AttributeList>
+            </MultilingualTextItem></ObjectList></MultilingualText></ObjectList>
+        </Hmi.TextGraphicList.TextListEntry>
+<Hmi.TextGraphicList.TextListEntry ID="28" CompositionName="Entries">
+          <AttributeList><DefaultEntry>false</DefaultEntry><From>6</From><Parent /><To>6</To></AttributeList>
+          <ObjectList><MultilingualText ID="29" CompositionName="Text"><ObjectList>
+            <MultilingualTextItem ID="30" CompositionName="Items">
+              <AttributeList><Culture>zh-CN</Culture>
+              <Text><body><p>6 - 等待下一批条件</p></body></Text></AttributeList>
+            </MultilingualTextItem></ObjectList></MultilingualText></ObjectList>
+        </Hmi.TextGraphicList.TextListEntry>
+    </ObjectList>
+  </Hmi.TextGraphicList.TextList>
+</Document>
