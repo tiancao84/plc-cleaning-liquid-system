@@ -1,0 +1,15 @@
+DATA_BLOCK "DB_定时器"
+{ S7_Optimized_Access := 'TRUE' }
+VERSION : 0.1
+NON_RETAIN
+   VAR 
+      T_回流1秒 {InstructionName := 'IEC_TIMER'; LibVersion := '1.0'} : IEC_TIMER;
+      T_混合5分钟 {InstructionName := 'IEC_TIMER'; LibVersion := '1.0'} : IEC_TIMER;
+      T_混合10秒 {InstructionName := 'IEC_TIMER'; LibVersion := '1.0'} : IEC_TIMER;
+   END_VAR
+
+
+BEGIN
+
+END_DATA_BLOCK
+
