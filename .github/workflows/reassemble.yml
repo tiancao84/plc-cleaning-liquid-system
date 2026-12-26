@@ -1,0 +1,33 @@
+name: Reassemble large files
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  reassemble:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reassemble and verify
+        run: |
+          mkdir -p "$(dirname "projects/plc-project1.zip")"
+          cat ".parts/plc-project1.zip.part"* > "projects/plc-project1.zip"
+          echo "6afbafcf0092c650427fc3d9e35cffc361d209bebe66b432f0279bb24ae12e5b  projects/plc-project1.zip" | sha256sum -c -
+          mkdir -p "$(dirname "projects/plc-project3.zip")"
+          cat ".parts/plc-project3.zip.part"* > "projects/plc-project3.zip"
+          echo "dab01739ec43d7333a6fbda72f9334228f6d3fa9d9a486dbcd2c56a93cd864bb  projects/plc-project3.zip" | sha256sum -c -
+          mkdir -p "$(dirname "projects/plc-project4.zip")"
+          cat ".parts/plc-project4.zip.part"* > "projects/plc-project4.zip"
+          echo "914cd2a5a8776013ed8700805e049ae27f074bb43f885bc64446c5800bbdcc92  projects/plc-project4.zip" | sha256sum -c -
+          mkdir -p "$(dirname "projects/plc-projectT.zip")"
+          cat ".parts/plc-projectT.zip.part"* > "projects/plc-projectT.zip"
+          echo "ae54f3a0c2f3e61db31902bf83da341629c82bcacd55160a67973ca867cbe7fd  projects/plc-projectT.zip" | sha256sum -c -
+      - name: Commit assembled files and remove parts
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git rm -r --quiet .parts .github/workflows/reassemble.yml
+          git commit -m "Reassemble large files"
+          git push
